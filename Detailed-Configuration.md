@@ -5,15 +5,15 @@ Download the [jenkins cucumber plugin]
 
 ## Install the jenkins cucumber plugin
 
-**Click the manage Jenkins link on the left hand navigation:**
+## Click the manage Jenkins link on the left hand navigation:
 ![manage jenkins]
 (https://github.com/masterthought/jenkins-cucumber-jvm-reports-plugin-java/raw/master/.README/manage_jenkins-1.jpg)
 
-**Click Manage Plugins**
+## Click Manage Plugins
 ![manage plugins]
 (https://github.com/masterthought/jenkins-cucumber-jvm-reports-plugin-java/raw/master/.README/manage_plugins.jpg)
 
-**Click Advanced Tab on the Manage Plugins Page**
+## Click Advanced Tab on the Manage Plugins Page
 ![advanced]
 (https://github.com/masterthought/jenkins-cucumber-jvm-reports-plugin-java/raw/master/.README/advanced.jpg)
 
