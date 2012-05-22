@@ -50,7 +50,7 @@
 **Check the box: Publish cucumber results as a report**
 **Enter the path relative to the job workspace where your cucumber.json file that you specified in the build step above is generated**
 ![installed]
-(https://github.com/masterthought/jenkins-cucumber-jvm-reports-plugin-java/raw/master/.README/configure_ruby.jpg)
+(https://github.com/masterthought/jenkins-cucumber-jvm-reports-plugin-java/raw/master/.README/configure_jvm.jpg)
 
 ## Notes on Configuration
 
