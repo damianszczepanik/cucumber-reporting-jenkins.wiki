@@ -2,4 +2,14 @@
 
 **Bug Fixes**
 
-1. Issue #10 - Fixed
+1. Issue #10 - Plugin now works on master and slaves
+2. Issue #8 - Project level link to latest completed build now added on jenkins project page
+3. Issue #7 - Config option to allow Skipped and Not Implemented steps to Fail the build
+4. Issue #6 - Fixed paths on the feature overview which were broken in certain situations
+
+**Enhancements**
+
+1. All config is now optional and in the advanced area
+2. Added Not Implemented/pending steps into the reports and graphs
+3. Colour coded the feature report stats table to serve as a legend for the colours on the report
+4. Added a cucumber icon to the project and job level links to the cucumber reports
