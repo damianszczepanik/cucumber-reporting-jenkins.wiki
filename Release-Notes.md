@@ -1,3 +1,10 @@
+## Cucumber-Reports Version 0.0.11
+
+**Bug Fixes**
+
+1. Issue #15 - Html feature reports were not linked correctly from overview when feature uri was a single word
+2. Issue #12 - Plugin could not continue if step had no result section. Workaround to handle this bug in cucumber
+
 ## Cucumber-Reports Version 0.0.10
 
 **Bug Fixes**
