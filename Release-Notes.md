@@ -1,3 +1,9 @@
+## Cucumber-Reports Version 0.0.12
+
+**Bug Fixes**
+
+1. Issue #17 - Fixed the Null Pointer that was thrown when no scenarios or no steps were present in feature files 
+
 ## Cucumber-Reports Version 0.0.11
 
 **Bug Fixes**
