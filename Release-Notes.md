@@ -1,3 +1,16 @@
+## Cucumber-Reports Version 0.0.14
+
+**Bug Fixes**
+
+1. Issue #22 - Fixed the Null Pointer that was thrown when plugin was finding json files that were not feature files 
+2. Issue #16 - Extracted Basic Report Functionality
+
+**Enhancements**
+
+1. moved the cucumber reporting core to another project: https://github.com/masterthought/cucumber-reporting
+2. created a mvn mojo project so you can run the reports from mvn command line: https://github.com/masterthought/maven-cucumber-reporting-mojo (thanks to remast for the work in this area I borrowed)
+3. added an option in the advanced config to turn off the default flash charts and replace them with javascript charts
+
 ## Cucumber-Reports Version 0.0.12
 
 **Bug Fixes**
