@@ -1,4 +1,4 @@
-## Cucumber-Reports Version 0.0.19
+## Cucumber-Reports Version 0.0.19 - designed to work with cucumber version 1.0.8
 
 **Enhancements**
 
