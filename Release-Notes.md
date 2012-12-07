@@ -1,3 +1,9 @@
+## Cucumber-Reports Version 0.0.19
+
+**Enhancements**
+
+1. Embedded Screenshots are now rendered
+
 ## Cucumber-Reports Version 0.0.14
 
 **Bug Fixes**
