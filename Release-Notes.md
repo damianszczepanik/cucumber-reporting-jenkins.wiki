@@ -1,6 +1,6 @@
 ## Cucumber-Reports Version 0.0.21
 
-**Bug-Fixes**
+**Bug Fixes**
 
 1. Issue35 - Error page now shown on error to produce report
 2. Issue47 - Output tag now rendered in reports
